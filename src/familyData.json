@@ -1,0 +1,290 @@
+{
+  "family": "Unagar",
+  "root": {
+    "id": "1",
+    "name": "Haribhai Unagar",
+    "gender": "male",
+    "status": "ancestor",
+    "spouse": {
+      "id": "2",
+      "name": "Samjuben Unagar",
+      "gender": "female"
+    },
+    "children": [
+      {
+        "id": "3",
+        "name": "Nanubhai Unagar",
+        "gender": "male",
+        "note": "Grandfather of Karan (narrator)",
+        "spouse": {
+          "id": "4",
+          "name": "Kanchanben",
+          "gender": "female"
+        },
+        "children": [
+          {
+            "id": "5",
+            "name": "Mahendrabhai Unagar",
+            "gender": "male",
+            "spouse": {
+              "id": "6",
+              "name": "Geetaben",
+              "gender": "female"
+            },
+            "children": [
+              {
+                "id": "7",
+                "name": "Karan Unagar",
+                "gender": "male",
+                "note": "Narrator / Self"
+              },
+              {
+                "id": "8",
+                "name": "Pinal Unagar",
+                "gender": "female"
+              }
+            ]
+          },
+          {
+            "id": "18",
+            "name": "Pareshbhai Unagar",
+            "gender": "male",
+            "spouse": {
+              "id": "19",
+              "name": "Nitaben",
+              "gender": "female"
+            },
+            "children": [
+              {
+                "id": "20",
+                "name": "Yashvi Unagar",
+                "gender": "female"
+              },
+              {
+                "id": "21",
+                "name": "Jay Unagar",
+                "gender": "male"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "22",
+        "name": "Jinabhai Unagar",
+        "gender": "male",
+        "spouse": {
+          "id": "23",
+          "name": "Labuben",
+          "gender": "female"
+        },
+        "children": [
+          {
+            "id": "24",
+            "name": "Mukeshbhai Unagar",
+            "gender": "male",
+            "spouse": {
+              "id": "25",
+              "name": "Asmitaben",
+              "gender": "female"
+            },
+            "children": [
+              {
+                "id": "26",
+                "name": "Adrit Unagar",
+                "gender": "male"
+              },
+              {
+                "id": "27",
+                "name": "Bhavti Unagar",
+                "gender": "female"
+              }
+            ]
+          },
+          {
+            "id": "28",
+            "name": "Bhaveshbhai Unagar",
+            "gender": "male",
+            "status": "deceased",
+            "spouse": {
+              "id": "29",
+              "name": "Satrupaben",
+              "gender": "female"
+            },
+            "children": [
+              {
+                "id": "30",
+                "name": "Dhruvansh Unagar",
+                "gender": "male"
+              }
+            ]
+          },
+          {
+            "id": "31",
+            "name": "Savanbhai Unagar",
+            "gender": "male",
+            "spouse": {
+              "id": "32",
+              "name": "Purvatiben",
+              "gender": "female"
+            },
+            "children": [
+              {
+                "id": "33",
+                "name": "Kartavya Unagar",
+                "gender": "male"
+              },
+              {
+                "id": "34",
+                "name": "Dhyana Unagar",
+                "gender": "female"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "35",
+        "name": "Chaganbhai Unagar",
+        "gender": "male",
+        "spouse": {
+          "id": "36",
+          "name": "Shardaben",
+          "gender": "female"
+        },
+        "children": [
+          {
+            "id": "37",
+            "name": "Pankajbhai Unagar",
+            "gender": "male",
+            "spouse": {
+              "id": "38",
+              "name": "Sejalben",
+              "gender": "female"
+            },
+            "children": [
+              {
+                "id": "39",
+                "name": "Jeni Unagar",
+                "gender": "female"
+              },
+              {
+                "id": "40",
+                "name": "Krishn Unagar",
+                "gender": "male"
+              }
+            ]
+          },
+          {
+            "id": "41",
+            "name": "Jaydeepbhai Unagar",
+            "gender": "male",
+            "spouse": {
+              "id": "42",
+              "name": "Bindiyaben",
+              "gender": "female"
+            },
+            "children": [
+              {
+                "id": "43",
+                "name": "Ram Unagar",
+                "gender": "male"
+              }
+            ]
+          },
+          {
+            "id": "44",
+            "name": "Mitalben Unagar",
+            "gender": "female",
+            "spouse": {
+              "id": "45",
+              "name": "Sanjaybhai",
+              "gender": "male"
+            },
+            "children": [
+              {
+                "id": "46",
+                "name": "Vivan",
+                "gender": "male"
+              },
+              {
+                "id": "47",
+                "name": "Rishiv",
+                "gender": "male"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "48",
+        "name": "Mansukhbhai Unagar",
+        "gender": "male",
+        "spouse": {
+          "id": "49",
+          "name": "Ranjanden",
+          "gender": "female",
+          "status": "deceased"
+        },
+        "children": [
+          {
+            "id": "50",
+            "name": "Anilbhai Unagar",
+            "gender": "male",
+            "spouse": {
+              "id": "51",
+              "name": "Daxaben",
+              "gender": "female"
+            },
+            "children": [
+              {
+                "id": "52",
+                "name": "Dharmi Unagar",
+                "gender": "female"
+              },
+              {
+                "id": "53",
+                "name": "Dax Unagar",
+                "gender": "male"
+              }
+            ]
+          },
+          {
+            "id": "54",
+            "name": "Atulbhai Unagar",
+            "gender": "male",
+            "maritalStatus": "unmarried"
+          }
+        ]
+      },
+      {
+        "id": "55",
+        "name": "Jaysukhbhai Unagar",
+        "gender": "male",
+        "spouse": {
+          "id": "56",
+          "name": "Hanshaben",
+          "gender": "female"
+        },
+        "children": [
+          {
+            "id": "57",
+            "name": "Lalitbhai Unagar",
+            "gender": "male",
+            "maritalStatus": "unmarried"
+          },
+          {
+            "id": "58",
+            "name": "Vijaybhai Unagar",
+            "gender": "male",
+            "spouse": {
+              "id": "59",
+              "name": "Ravinaben",
+              "gender": "female"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
